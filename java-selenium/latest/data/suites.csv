@@ -1,37 +1,37 @@
 "DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
 "  As a saucedemo shopper
   I want to buy the products in my cart
-  So that I receive an order confirmation","11231","Complete a purchase of multiple products","","2026-11-29","broken","2026-11-29","","Checkout","Complete a purchase of multiple products",""
+  So that I receive an order confirmation","31744","Checkout requires a postal code","","2026-11-30","broken","2026-11-30","","Checkout","Checkout requires a postal code",""
 "  As a saucedemo shopper
-  I want to log in with my account
-  So that I can browse and purchase products","1468","Successful login with a pooled user","","2026-11-29","passed","2026-11-29","","Login","Successful login with a pooled user",""
+  I want to buy the products in my cart
+  So that I receive an order confirmation","15504","Complete a purchase of multiple products","","2026-11-30","broken","2026-11-30","","Checkout","Complete a purchase of multiple products",""
 "  As a saucedemo shopper
   I want the cart to accurately reflect what I've added or removed
-  So that I don't get billed for the wrong items","26383","Items added to the cart appear on the checkout overview","","2026-11-29","broken","2026-11-29","","Cart","Items added to the cart appear on the checkout overview",""
+  So that I don't get billed for the wrong items","15568","Adding and removing items updates the cart badge","","2026-11-30","broken","2026-11-30","","Cart","Adding and removing items updates the cart badge",""
 "  As a saucedemo shopper
   I want to log in with my account
-  So that I can browse and purchase products","1423","Login is rejected for invalid credentials","","2026-11-29","passed","2026-11-29","","Login","Login is rejected for invalid credentials",""
-"  As a saucedemo shopper
-  I want to buy the products in my cart
-  So that I receive an order confirmation","11552","Complete a purchase of multiple products","","2026-11-29","broken","2026-11-29","","Checkout","Complete a purchase of multiple products",""
+  So that I can browse and purchase products","852","Login is rejected for invalid credentials","","2026-11-30","passed","2026-11-30","","Login","Login is rejected for invalid credentials",""
 "  As a saucedemo shopper
   I want to log in with my account
-  So that I can browse and purchase products","1597","A locked-out user is rejected at login","","2026-11-29","passed","2026-11-29","","Login","A locked-out user is rejected at login",""
+  So that I can browse and purchase products","899","Login is rejected for invalid credentials","","2026-11-30","passed","2026-11-30","","Login","Login is rejected for invalid credentials",""
 "  As a saucedemo shopper
   I want to buy the products in my cart
-  So that I receive an order confirmation","15972","Complete a purchase of a single product","","2026-11-29","broken","2026-11-29","","Checkout","Complete a purchase of a single product",""
+  So that I receive an order confirmation","10962","Complete a purchase of a single product","","2026-11-30","broken","2026-11-30","","Checkout","Complete a purchase of a single product",""
+"  As a saucedemo shopper
+  I want to buy the products in my cart
+  So that I receive an order confirmation","10690","Complete a purchase of multiple products","","2026-11-30","broken","2026-11-30","","Checkout","Complete a purchase of multiple products",""
+"  As a saucedemo shopper
+  I want to log in with my account
+  So that I can browse and purchase products","902","A locked-out user is rejected at login","","2026-11-30","passed","2026-11-30","","Login","A locked-out user is rejected at login",""
+"  As a saucedemo shopper
+  I want to log in with my account
+  So that I can browse and purchase products","984","Successful login with a pooled user","","2026-11-30","passed","2026-11-30","","Login","Successful login with a pooled user",""
+"  As a saucedemo shopper
+  I want to log in with my account
+  So that I can browse and purchase products","13319","Login is rejected for invalid credentials","","2026-11-30","passed","2026-11-30","","Login","Login is rejected for invalid credentials",""
+"  As a saucedemo shopper
+  I want to buy the products in my cart
+  So that I receive an order confirmation","23264","problem_user cannot complete checkout because the last name field is broken","","2026-11-30","broken","2026-11-30","","Checkout","problem_user cannot complete checkout because the last name field is broken",""
 "  As a saucedemo shopper
   I want the cart to accurately reflect what I've added or removed
-  So that I don't get billed for the wrong items","11161","Adding and removing items updates the cart badge","","2026-11-29","broken","2026-11-29","","Cart","Adding and removing items updates the cart badge",""
-"  As a saucedemo shopper
-  I want to buy the products in my cart
-  So that I receive an order confirmation","21486","problem_user cannot complete checkout because the last name field is broken","","2026-11-29","broken","2026-11-29","","Checkout","problem_user cannot complete checkout because the last name field is broken",""
-"  As a saucedemo shopper
-  I want to buy the products in my cart
-  So that I receive an order confirmation","11481","Checkout requires a postal code","","2026-11-29","broken","2026-11-29","","Checkout","Checkout requires a postal code",""
-"  As a saucedemo shopper
-  I want to log in with my account
-  So that I can browse and purchase products","1392","Login is rejected for invalid credentials","","2026-11-29","passed","2026-11-29","","Login","Login is rejected for invalid credentials",""
-"  As a saucedemo shopper
-  I want to log in with my account
-  So that I can browse and purchase products","11296","Login is rejected for invalid credentials","","2026-11-29","passed","2026-11-29","","Login","Login is rejected for invalid credentials",""
+  So that I don't get billed for the wrong items","23366","Items added to the cart appear on the checkout overview","","2026-11-30","broken","2026-11-30","","Cart","Items added to the cart appear on the checkout overview",""
