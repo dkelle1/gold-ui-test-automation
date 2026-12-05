@@ -1,1 +1,0 @@
-[SEVERE] 1796398924304 https://www.saucedemo.com/assets/index-_YRElQXA.js 3 Permissions policy violation: unload is not allowed in this document.
