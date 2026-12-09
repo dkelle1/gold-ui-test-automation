@@ -1,0 +1,1 @@
+[Severe] 2026-12-09T16:01:30.2110000Z https://www.saucedemo.com/assets/index-_YRElQXA.js 3 Permissions policy violation: unload is not allowed in this document.
