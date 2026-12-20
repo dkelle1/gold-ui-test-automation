@@ -1,0 +1,3 @@
+[Severe] 2026-12-20T09:04:07.9730000Z https://www.saucedemo.com/assets/index-BTmmsA38.js 3 Permissions policy violation: unload is not allowed in this document.
+[Severe] 2026-12-20T09:04:08.3100000Z https://events.backtrace.io/api/unique-events/submit?universe=UNIVERSE&token=TOKEN - Failed to load resource: the server responded with a status of 401 (Unauthorized)
+[Severe] 2026-12-20T09:04:08.3110000Z https://events.backtrace.io/api/summed-events/submit?universe=UNIVERSE&token=TOKEN - Failed to load resource: the server responded with a status of 401 (Unauthorized)
